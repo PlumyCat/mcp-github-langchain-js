@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "langchain-js": {
+      "command": "node",
+      "args": [
+        "/chemin/vers/votre/projet/dist/index.js"
+      ],
+      "env": {
+        "GITHUB_TOKEN": "votre_token_optionnel"
+      }
+    }
+  }
+}

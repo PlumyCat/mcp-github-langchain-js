@@ -1,0 +1,30 @@
+{
+  "name": "mcp-langchain-js-server",
+  "version": "1.0.0",
+  "description": "MCP server to search the LangChainJS GitHub repository",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PlumyCat/mcp-github-langchain-js.git"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "start": "node dist/index.js",
+    "watch": "nodemon --exec ts-node src/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.4",
+    "@octokit/rest": "^22.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "nodemon": "^3.1.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
